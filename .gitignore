@@ -1,0 +1,14 @@
+# Outputs
+*.xlsx
+*.xlsm
+
+# PowerShell modules/artifacts
+*.ps1xml
+*.psd1
+*.psm1
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
